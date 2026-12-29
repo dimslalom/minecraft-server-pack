@@ -1,0 +1,36 @@
+# Everything is private unless it is listed here. Never add: world, backups, logs, EasyAuth/ (passwords),
+# whitelist.json, ops.json, usercache.json, server/server.properties (holds a secret), PRIVATE.md, private.properties
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/PLAN.md
+!/setup.ps1
+!/start.bat
+!/gatekeeper.properties
+!/mods.lock.json
+!/launcher/
+!/settings/
+!/tests/
+!/server-icon.png
+!/phone/
+/launcher/*
+!/launcher/Gatekeeper.java
+/settings/*
+!/settings/server.properties
+!/settings/EasyAuth/
+/settings/EasyAuth/*
+!/settings/EasyAuth/main.conf
+!/settings/EasyAuth/extended.conf
+!/settings/EasyAuth/storage.conf
+!/settings/EasyAuth/technical.conf
+!/settings/voicechat/
+/tests/*
+!/tests/*.py
+/phone/*
+!/phone/src/
+!/phone/*.py
+!/phone/*.sh
+!/phone/widths.json
+!/phone/wiki.txt
+!/phone/phone.jar

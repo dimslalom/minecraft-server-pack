@@ -1,0 +1,262 @@
+# The phone's Wiki. The text is wrapped and spread over pages by itself.
+#   == Title | item for the picture | short name under the picture     a chapter, shown on the first screen (9 fit on one screen)
+#   -- Title | item for the picture | short name under the picture     a topic inside that chapter (leave out for a one-topic chapter)
+#   !recipe=item   !guide=page of the factory guidebook   !run=command   !web=address        buttons under the text
+#   > Heading                                                          each line after it starts on a new line. Plain letters only.
+
+== Start here | minecraft:compass | Start
+> Your phone
+Press Shift+F or type /phone. Everything on this server starts there: messages, teleports, homes, graves, claims and a map.
+> Your first day
+1. Set a home where you settle.
+2. Claim your land.
+3. Make a small backpack.
+4. Build a Grinder when you want machines.
+> No downloads
+All new items work in normal Minecraft. Only voice calls need a mod. See Settings, Voice.
+
+== Homes and travel | minecraft:ender_pearl | Travel
+> Homes
+Save up to 10 places in the Homes app. Tap one to go there. Stand still for 5 seconds while it counts down.
+> Visit a friend
+Open Teleport and pick a friend. They get 60 seconds to accept.
+> Go back
+Tap Go back to return to where you were, even after you died.
+> Explore
+Random drops you somewhere 500 to 5000 blocks away. You can use it once every 10 minutes.
+
+== Claims | minecraft:golden_shovel | Claims
+!recipe=goml:makeshift_claim_anchor
+> Protect your base
+Place a claim anchor. Nobody else can build or break things around it until you trust them in the Claims app.
+> First anchor
+You need 4 logs, 4 stone and 1 ender pearl. It protects 10 blocks in every direction.
+> Bigger claims
+Better anchors reach 25, 50, 75, 125 and 200 blocks. Each one is made from the one before.
+> See the edges
+Use Edges in the Claims app, or wear Goggles of Claim Revealing.
+
+== Graves | minecraft:recovery_compass | Graves
+> You died?
+Your items wait in a grave where you died. Open Graves on the phone to find it.
+> Get it back
+Sneak and right-click the grave to take everything at once.
+> Time limit
+Only you can open it for the first 15 minutes. After that anyone can. The grave itself stays.
+
+== Time savers | minecraft:diamond_axe | Shortcuts
+-- Trees | minecraft:iron_axe | Trees
+> Trees
+Break one log with an axe and the whole tree comes down. It uses up the axe as if you cut every log.
+> Just one log
+Sneak while chopping to break only that log.
+-- Ores | minecraft:iron_pickaxe | Ores
+> Ores
+Mine one ore with the right pickaxe and the whole vein breaks, up to 100 blocks. Your pickaxe wears down for each one.
+-- Crops | minecraft:wheat | Crops
+> Crops
+Right-click a grown crop to pick it. It is planted again by itself. No hoe needed.
+> Bigger area
+Hold a better hoe to pick more crops at once.
+-- Doors | minecraft:oak_door | Doors
+> Double doors
+Open one side of a double door and the other side opens too.
+
+== Factory | minecraft:piston | Factory
+-- First machine | minecraft:smooth_stone_slab | Begin
+!recipe=polyfactory:grinder
+!guide=basics/getting_started
+> What is it?
+Machines that grind, press, mix, move and build things for you. You start by hand and end with a full factory.
+> 1. Grinder
+Craft a Grinder and a Hand Crank. Put the crank on top of the Grinder.
+> 2. Coal dust
+Put coal or charcoal in the Grinder. Keep clicking the crank until you get Coal Dust.
+> 3. Steel
+Craft 2 iron ingots, 1 Coal Dust and 1 redstone into Steel Alloy Mixture. Smelt it in a furnace.
+> 4. What next?
+Steel makes axles, gears and machine parts. Next, build a windmill so you can stop cranking.
+-- Power | minecraft:wind_charge | Power
+!recipe=polyfactory:steam_engine
+!guide=rotation/about
+> How power works
+Machines run on spinning. Speed is how fast they work. Capacity is how many machines you can run.
+> All stopped?
+If the machines need more capacity than you make, everything stops. Add power or remove a machine.
+> Hand Crank
+The first one. Works only while you click it.
+> Windmill
+Place an Axle sideways and add 2 to 8 Windmill Sails. Free power. In the Overworld, higher is better. Ocean, beach and mountain help too.
+> Steam Engine
+Burns any furnace fuel, but very quickly. Strong, and works anywhere. It needs 10 seconds to reach full power.
+> Diesel Engine
+Runs on Biodiesel. A late-game engine with gears you can choose.
+-- Moving power | minecraft:iron_chain | Gears
+!recipe=polyfactory:steel_gear
+!guide=rotation/steel_gear
+> Axles
+Axles carry the spin in a straight line. Gears and gearboxes turn corners.
+> Big and small
+Small gear into big gear: half the speed, twice the capacity. Big into small does the opposite.
+> Chain Drive
+Join two with iron chains to send power up to 32 blocks. Hang a Chain Lift on the chain to ride it.
+> Where it plugs in
+Grinder: top or bottom. Press and Mixer: left or right side of the upper half.
+-- Making things | minecraft:anvil | Machines
+!recipe=polyfactory:press
+!guide=crafting/mechanical_press
+> Grinder
+Turns stone to cobblestone, then gravel, then sand. Stripped logs become Saw Dust.
+> More metal
+Grind raw iron, copper or gold first. You always get 1 crushed ore and often a second one.
+> Press
+Flattens things. Steel becomes Steel Plates, and Saw Dust becomes Wooden Plates.
+> Mixer
+Mixes items and liquids. Some mixes need heat, so put a lit campfire or lava under it.
+> Dried kelp
+Conveyors need Treated Dried Kelp: 16 dried kelp and 1 black dye in a heated Mixer.
+> Crafter
+The Mechanical Crafter crafts by itself, so a line of machines can build finished items.
+> More machines
+The Sawmill cuts wood with less waste. The Trommel sorts out useful bits by chance.
+-- Moving items | minecraft:hopper | Belts
+!recipe=polyfactory:conveyor
+!guide=item_transport/conveyor
+> Conveyors
+Belts that carry items, and you. They need power, but add no extra load.
+> Funnels
+A Funnel moves items between a chest and a belt. Use a Wrench to change its direction.
+> Sorting
+Put a Splitter on a belt. Click it with an Item Filter to choose what goes left or right.
+> Big storage
+Deep Storage holds 336 stacks. An Output Buffer behind a machine catches what it makes.
+-- Robots | minecraft:dispenser | Robots
+!recipe=polyfactory:miner
+!guide=rotation/mechanical_miner
+> Miner
+Give it a tool and power from the back. It breaks blocks and hits mobs up to 2 blocks away.
+> Planter, Placer
+The Planter puts down seeds and saplings. The Placer puts down blocks. With a Miner they make a farm.
+> Portable Drill
+A drill for your hand. It needs a drill head and Biodiesel. It can dig 3x3 or follow a vein.
+-- Liquids | minecraft:bucket | Liquids
+!recipe=polyfactory:primitive_smeltery
+!guide=fluids/about
+> Pipes
+Copper Pipes carry liquids, but only with a powered Pump. Fluid Tanks store them.
+> Smeltery
+Melts metal and usually gives more than a furnace. Start with the Primitive Smeltery.
+> Casting
+Put a Faucet over a Casting Table to pour molten metal into shapes.
+> Industrial
+The Industrial Smeltery is a 3x3x3 build that melts 9 items at once.
+-- Signals | minecraft:redstone | Signals
+!recipe=polyfactory:cable
+!guide=cable/about
+> Cables
+Cables carry numbers and text between blocks. A cable has 4 channels, so 4 signals can share it.
+> Show it
+Nixie Tubes and Hologram Projectors can show a number, such as how full a chest is.
+> Redstone
+Redstone Input and Output join cables to normal redstone. There is a wireless version too.
+-- Tools | minecraft:spyglass | Tools
+!recipe=polyfactory:wrench
+!guide=basics/wrench
+> Wrench
+Look at a machine while holding it to see its settings. Left-click picks a setting. Right-click changes it.
+> Multimeter
+Look at a machine to see its speed, load and problems. Use it first when something won't run.
+> Spray Can
+Fill it with dye to colour pipes, cables, wool and glass.
+
+== Backpacks | minecraft:bundle | Backpacks
+!recipe=serverbackpacks:small
+> Sizes
+Small holds 9 stacks, medium 18 and large 27. Upgrade the one you have on a crafting table.
+> Small Backpack
+You need 1 chest, 2 leather, 3 string and 1 copper ingot. The Recipe button shows the shape.
+> Special ones
+EnderPack opens your ender chest. LavaPack destroys the oldest items when it is full.
+> Shared bag
+Drop two GlobalPacks and an ender pearl on the ground together. Both then share 54 slots.
+> Modules
+Add a crafting table, jukebox or item magnet to a backpack at a smithing table.
+
+== Cooking | minecraft:campfire | Cooking
+!recipe=farmersdelight:cooking_pot
+!web=https://github.com/vectorwing/FarmersDelight/wiki
+> Start with a knife
+Make a Flint Knife from flint and a stick. Cut grass with it to get Straw.
+> Cutting Board
+Put food on the board and use a knife on it to slice it.
+> Cooking Pot
+Put it over heat, like a campfire. Add ingredients and serve the meal in bowls.
+> Skillet
+Stand near heat with the Skillet in one hand and food in the other to fry it.
+> New crops
+Look for wild tomatoes, onions, cabbages and rice. Rice grows in shallow water.
+> Rich Soil
+Place Organic Compost and wait. It becomes Rich Soil, which helps crops grow.
+
+== Fishing | minecraft:fishing_rod | Fishing
+> New fish
+Each kind of place has its own fish. Some only bite in certain weather or under a full moon.
+> Crates
+You can fish up loot crates. Look at the sky and sneak + right-click to open one.
+> Better rods
+You can craft a Blaze Rod, or strengthen a rod with 4 diamonds. You can fish in the Nether and the End too.
+
+== New mobs | minecraft:axolotl_bucket | Mobs
+!web=https://github.com/Faboslav/friends-and-foes/wiki
+> Friendly
+Crabs, penguins and flower-covered Mooblooms. A Glare can be tamed.
+> Golems
+Build a Tuff Golem from tuff, wool and a pumpkin. It holds an item for you.
+> Hide and seek
+A Rascal hides in the mines. Find it three times and it gives you a reward.
+> Dangerous
+Maulers in dry lands, Barnacles in the sea, and Iceologers and Illusioners in raids.
+> Wildfire
+A boss in Nether citadels. Beat it for its crown.
+
+== New lands | minecraft:grass_block | Lands
+-- Overworld | minecraft:oak_sapling | Overworld
+!web=https://stardustlabs.miraheze.org/wiki/Terralith
+> Overworld
+About 95 new biomes: canyons, floating islands, volcanoes and more. All made from normal blocks.
+> Old places
+Look for ruins, cottages, towers, graveyards and boats. Many have loot, and some tell a small story.
+-- Nether | minecraft:netherrack | Nether
+> Nether
+Seven new biomes and a taller Nether. It is much harder than normal, so bring good armour.
+> Castles
+Big structures hide strong loot and special weapons. Go with friends. One holds a boss.
+-- The End | minecraft:end_stone | The End
+!web=https://stardustlabs.miraheze.org/wiki/Nullscape
+> The End
+Much taller, with floating valleys, broken islands and crystal peaks. Bring blocks and slow falling.
+
+== Enchantments | minecraft:enchanted_book | Magic
+!web=https://wiki.explorerseden.eu/en/enchantments_encore/home
+> New enchantments
+You find them as usual: at the table, in chests and from villagers. Some mobs wear them.
+> What do they do?
+There are over 100. The Website button lists each one, what it does and which items it fits.
+> Watch out
+Names that start with "Curse of" are bad for you. Check before you put a book on good gear.
+
+== Decorations | minecraft:painting | Decor
+!recipe=polydecorations:oak_bench
+> Furniture
+Benches, tables, shelves, tool racks, baskets, mailboxes, statues, globes and ghost lights.
+> Canvas
+Paint your own picture on a Canvas with dyes.
+> Mob heads
+Most mobs sometimes drop their head when they die. Looting makes it more likely.
+
+== All recipes | minecraft:crafting_table | Recipes
+!run=polydex
+> Find any recipe
+Tap Browse to see every item, how to make it and what it is used for.
+> What am I looking at?
+Look at a block or machine. Its name and state show at the top of your screen.
