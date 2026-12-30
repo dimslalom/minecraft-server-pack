@@ -9,7 +9,7 @@ def edit(p, *kv):
     open(p, "w", encoding="utf8").write(s)
 if "keep" not in sys.argv:
     shutil.rmtree(D, True); shutil.copytree(R + "/server", S, ignore=lambda p, n: ["logs", "session.lock"] if os.path.basename(p) in ("server", "world") else [])
-    edit(S + "/server.properties", ("server-port=25570", "server-port=27570"), ("motd=Friends server", "motd=PHONE TEST COPY"))
+    edit(S + "/server.properties", ("server-port=25570", "server-port=27570"))
     shutil.copy(R + "/settings/EasyAuth/extended.conf", S + "/config/EasyAuth/extended.conf")
     A = S + "/config/polymer/auto-host.json"; j = json.load(open(A, encoding="utf8")); j["enabled"] = True; j["settings"] = {"forced_address": ""}; json.dump(j, open(A, "w", encoding="utf8"))
     w = json.load(open(S + "/whitelist.json")); w += [{"uuid": f"00000000-0000-3000-8000-{i:012d}", "name": n} for i, n in enumerate(("PhoneBotA", "PhoneBotB", "TestFriend", "PhoneBotC", "PhoneBotD", "PhoneBotE", "PhoneBotF", "PhoneBotG", "PhoneBotH", "PhoneBotI", "PhoneBotJ", "PhoneBotK", "PhoneBotL"))]; json.dump(w, open(S + "/whitelist.json", "w"))
